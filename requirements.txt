@@ -1,0 +1,10 @@
+# Pinned versions known to work together.
+# MediaPipe is pinned to 0.10.9 — newer releases (0.10.10+) have a broken
+# `mediapipe.solutions` API on many systems ("module 'mediapipe' has no
+# attribute 'solutions'"). 0.10.9 is the widely-confirmed stable version.
+mediapipe==0.10.9
+numpy>=1.24,<2.0
+opencv-python>=4.8,<4.11
+PyQt6>=6.6
+pyqtgraph>=0.13
+plyer>=2.1
